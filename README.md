@@ -119,7 +119,7 @@ agentic_rag_chatbot/
 
 ```bash
 git clone https://github.com/harshkushwaha7x/Multi-Source-Agentic-RAG-System-.git
-cd Multi-Source Agentic RAG System
+cd Multi-Source-Agentic-RAG-System-
 ```
 
 ### Install Dependencies
